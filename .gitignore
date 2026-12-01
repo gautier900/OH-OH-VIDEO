@@ -6,6 +6,9 @@ out/
 .idea/shelf/
 *.iws
 
-# Vidéos produites par l'application (les vidéos de test sont régénérables, voir README)
+# Vidéos de test : régénérables avec donnees-test/generer-videos.sh
+donnees-test/*.mp4
+
+# Vidéos produites par l'application
 sortie/
 *.tmp.mp4

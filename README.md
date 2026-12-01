@@ -26,6 +26,22 @@ Elle passe les options suivantes à la JVM :
 --module-path /etc/javafx-sdk-21.0.13/lib --add-modules javafx.controls,javafx.fxml -Djava.library.path=/usr/lib/jni
 ```
 
+## Données de test
+
+Les vidéos de test ne sont pas versionnées : on les génère avec
+
+```
+./donnees-test/generer-videos.sh
+```
+
+| Fichier | Contenu | Sert à tester |
+|---|---|---|
+| `test.mp4` | Mire 640×360, 25 i/s, 5 s, **sans son** | Vidéo sans piste audio ; vidéo trop courte pour le générique |
+| `test-audio.mp4` | Même mire, 5 s, sinus 440 Hz | Conservation du son (commande de l'annexe) |
+| `test-long-audio.mp4` | Même mire, 30 s, sinus 440 Hz | Générique complet, droit et en perspective |
+| `generique-court.txt` | 6 lignes | Cas simple |
+| `generique-long.txt` | 36 lignes, lignes vides, accents, ligne trop large | Espacements, UTF-8, dépassement de largeur |
+
 ## Organisation du code
 
 ```

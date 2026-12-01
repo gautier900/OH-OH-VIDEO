@@ -1,0 +1,36 @@
+IL Y A BIEN LONGTEMPS, DANS UN IUT LOINTAIN...
+
+
+Épisode S5
+LE RÉVEIL DU PIXEL
+
+
+Les étudiants de troisième année
+affrontent un défi redoutable :
+faire défiler du texte sur une vidéo,
+image après image,
+sans jamais bloquer l'interface.
+
+
+Réalisation
+Gautier Beley
+
+Traitement d'image
+OpenCV 4.6
+
+Interface graphique
+JavaFX 21
+
+Bande son
+ffmpeg
+
+
+Cette ligne est volontairement très longue pour vérifier ce qui se passe quand le texte dépasse la largeur de l'image
+
+Caractères spéciaux : àâäéèêëîïôöùûüç ÀÉÈÇ œ æ « » € …
+
+
+
+Que la programmation soit avec vous.
+
+FIN

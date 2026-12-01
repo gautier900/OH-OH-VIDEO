@@ -42,7 +42,7 @@ Principe clé : **le moteur ne connaît pas l'interface** (testable sans fenêtr
 
 ### Phase 0 — Fondations
 - [x] 1. Mise en place du projet : config IntelliJ, packages, `git init` + `.gitignore`, README squelette
-- [ ] 2. Fichiers de test : `test.mp4` (muette), `test-audio.mp4`, 2 fichiers texte de générique
+- [x] 2. Fichiers de test : `test.mp4` (muette), `test-audio.mp4`, `test-long-audio.mp4`, 2 fichiers texte de générique
 
 ### Phase 1 — Moteur vidéo
 - [ ] 3. Modèle : `RenderSettings`, `CreditsStyle`, `VideoInfo`, exception métier
