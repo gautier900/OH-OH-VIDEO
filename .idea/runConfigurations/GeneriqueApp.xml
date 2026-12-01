@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="GeneriqueApp" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="generique.app.GeneriqueApp" />
+    <module name="VIDEO" />
+    <option name="VM_PARAMETERS" value="--module-path /etc/javafx-sdk-21.0.13/lib --add-modules javafx.controls,javafx.fxml -Djava.library.path=/usr/lib/jni" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

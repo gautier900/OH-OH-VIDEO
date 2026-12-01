@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="javafx-21">
+    <CLASSES>
+      <root url="file:///etc/javafx-sdk-21.0.13/lib" />
+    </CLASSES>
+    <JAVADOC />
+    <NATIVE>
+      <root url="file:///etc/javafx-sdk-21.0.13/lib" />
+    </NATIVE>
+    <SOURCES />
+    <jarDirectory url="file:///etc/javafx-sdk-21.0.13/lib" recursive="false" />
+  </library>
+</component>

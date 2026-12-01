@@ -1,0 +1,11 @@
+# Compilation IntelliJ
+out/
+
+# Réglages IntelliJ propres à chaque poste (le reste de .idea est partagé)
+.idea/workspace.xml
+.idea/shelf/
+*.iws
+
+# Vidéos produites par l'application (les vidéos de test sont régénérables, voir README)
+sortie/
+*.tmp.mp4
