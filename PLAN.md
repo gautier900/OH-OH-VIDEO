@@ -45,7 +45,7 @@ Principe clé : **le moteur ne connaît pas l'interface** (testable sans fenêtr
 - [x] 2. Fichiers de test : `test.mp4` (muette), `test-audio.mp4`, `test-long-audio.mp4`, 2 fichiers texte de générique
 
 ### Phase 1 — Moteur vidéo
-- [ ] 3. Modèle : `RenderSettings`, `CreditsStyle`, `VideoInfo`, exception métier
+- [x] 3. Modèle : `RenderSettings`, `CreditsStyle`, `VideoInfo`, exception métier
 - [ ] 4. Lecture des infos vidéo (`VideoCapture`) + erreurs « fichier absent », « vidéo illisible »
 - [ ] 5. Copie vidéo à l'identique + erreurs « codec indisponible », « sortie impossible »
 - [ ] 6. Lecture du fichier texte (UTF-8, lignes vides conservées)
