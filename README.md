@@ -49,7 +49,9 @@ src/generique/
 ├── app/        GeneriqueApp : point d'entrée, chargement d'OpenCV
 ├── model/      CreditsStyle, VideoInfo, RenderSettings : données du traitement
 ├── exception/  VideoProcessingException : erreur avec message pour l'utilisateur
-├── video/      VideoReader : ouverture d'une vidéo et lecture de ses caractéristiques
+├── video/      VideoReader : ouverture d'une vidéo, caractéristiques, lecture image par image
+│               VideoFileWriter : écriture d'une vidéo image par image
+│               OutputFormat : formats de sortie (.mp4 → mp4v, .avi → MJPG)
 └── ui/         main.fxml : interface
 ```
 

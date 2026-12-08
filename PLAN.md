@@ -47,7 +47,7 @@ Principe clé : **le moteur ne connaît pas l'interface** (testable sans fenêtr
 ### Phase 1 — Moteur vidéo
 - [x] 3. Modèle : `RenderSettings`, `CreditsStyle`, `VideoInfo`, exception métier
 - [x] 4. Lecture des infos vidéo (`VideoCapture`) + erreurs « fichier absent », « vidéo illisible »
-- [ ] 5. Copie vidéo à l'identique + erreurs « codec indisponible », « sortie impossible »
+- [x] 5. Copie vidéo à l'identique + erreurs « codec indisponible », « sortie impossible »
 - [ ] 6. Lecture du fichier texte (UTF-8, lignes vides conservées)
 - [ ] 7. Rendu du texte en image (Java2D → `Mat`)
 - [ ] 8. Calcul de la position (tests JUnit)

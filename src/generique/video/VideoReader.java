@@ -5,6 +5,7 @@ import java.nio.file.Path;
 
 import generique.exception.VideoProcessingException;
 import generique.model.VideoInfo;
+import org.opencv.core.Mat;
 import org.opencv.videoio.VideoCapture;
 import org.opencv.videoio.Videoio;
 
@@ -55,6 +56,16 @@ public final class VideoReader implements AutoCloseable {
     /** Caractéristiques de la vidéo, lues à l'ouverture. */
     public VideoInfo info() {
         return info;
+    }
+
+    /**
+     * Lit l'image suivante dans {@code frame}, qui est réutilisée d'un appel à l'autre
+     * pour ne pas allouer une nouvelle image à chaque fois.
+     *
+     * @return {@code false} quand il n'y a plus d'image à lire
+     */
+    public boolean readNextFrame(Mat frame) {
+        return capture.read(frame);
     }
 
     /** Libère la vidéo. Appelé automatiquement à la fin d'un try-with-resources. */
