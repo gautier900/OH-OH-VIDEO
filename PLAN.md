@@ -50,8 +50,8 @@ Principe clé : **le moteur ne connaît pas l'interface** (testable sans fenêtr
 - [x] 5. Copie vidéo à l'identique + erreurs « codec indisponible », « sortie impossible »
 - [x] 6. Lecture du fichier texte (UTF-8, lignes vides conservées)
 - [x] 7. Rendu du texte en image (Java2D → `Mat`)
-- [ ] 8. Calcul de la position (tests JUnit)
-- [ ] 9. Incrustation du générique droit → premier générique visible
+- [x] 8. Calcul de la position (tests JUnit)
+- [x] 9. Incrustation du générique droit → premier générique visible
 
 ### Phase 2 — Son et perspective
 - [ ] 10. Conservation du son (ffmpeg via `ProcessBuilder`, fichier temporaire, vidéo sans audio, ffmpeg absent)

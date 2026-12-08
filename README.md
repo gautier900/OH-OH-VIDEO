@@ -26,6 +26,11 @@ Elle passe les options suivantes à la JVM :
 --module-path /etc/javafx-sdk-21.0.13/lib --add-modules javafx.controls,javafx.fxml -Djava.library.path=/usr/lib/jni
 ```
 
+## Tests unitaires
+
+JUnit 5.11.4 (librairie IntelliJ `junit-jupiter`, jars pris dans le dépôt Maven local `~/.m2`).
+Les tests sont dans `test/` ; on les lance avec la configuration **Tous les tests**.
+
 ## Données de test
 
 Les vidéos de test ne sont pas versionnées : on les génère avec
@@ -59,9 +64,12 @@ src/generique/
 ├── io/         CreditsTextReader : lecture du fichier texte du générique (UTF-8)
 ├── render/     CreditsRenderer : dessin du générique complet dans une image transparente (Java2D)
 │               MatConverter : conversion BufferedImage (ABGR) → Mat OpenCV (BGRA)
+│               ScrollPositionCalculator : position du générique en fonction du temps
+│               FrameCompositor : superposition d'une image transparente sur une image vidéo
 ├── video/      VideoReader : ouverture d'une vidéo, caractéristiques, lecture image par image
 │               VideoFileWriter : écriture d'une vidéo image par image
 │               OutputFormat : formats de sortie (.mp4 → mp4v, .avi → MJPG)
+│               CreditsVideoProcessor : le moteur (lire → incruster → écrire)
 └── ui/         main.fxml : interface
 ```
 

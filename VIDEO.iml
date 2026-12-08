@@ -4,6 +4,7 @@
     <exclude-output />
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/test" isTestSource="true" />
       <excludeFolder url="file://$MODULE_DIR$/out" />
       <excludeFolder url="file://$MODULE_DIR$/VideoGrabSkel-20261201" />
     </content>
@@ -11,5 +12,6 @@
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="library" name="opencv" level="project" />
     <orderEntry type="library" name="javafx-21" level="project" />
+    <orderEntry type="library" scope="TEST" name="junit-jupiter" level="project" />
   </component>
 </module>
