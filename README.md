@@ -42,6 +42,12 @@ Les vidéos de test ne sont pas versionnées : on les génère avec
 | `generique-court.txt` | 6 lignes | Cas simple |
 | `generique-long.txt` | 36 lignes, lignes vides, accents, ligne trop large | Espacements, UTF-8, dépassement de largeur |
 
+## Format du fichier de générique
+
+- Texte brut encodé en **UTF-8** (les autres encodages sont refusés avec un message clair).
+- Une ligne du fichier = une ligne du générique ; les lignes vides servent d'espacement.
+- Les lignes vides au début et à la fin du fichier sont ignorées.
+
 ## Organisation du code
 
 ```
@@ -49,6 +55,7 @@ src/generique/
 ├── app/        GeneriqueApp : point d'entrée, chargement d'OpenCV
 ├── model/      CreditsStyle, VideoInfo, RenderSettings : données du traitement
 ├── exception/  VideoProcessingException : erreur avec message pour l'utilisateur
+├── io/         CreditsTextReader : lecture du fichier texte du générique (UTF-8)
 ├── video/      VideoReader : ouverture d'une vidéo, caractéristiques, lecture image par image
 │               VideoFileWriter : écriture d'une vidéo image par image
 │               OutputFormat : formats de sortie (.mp4 → mp4v, .avi → MJPG)
