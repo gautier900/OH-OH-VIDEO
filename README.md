@@ -46,8 +46,11 @@ Les vidéos de test ne sont pas versionnées : on les génère avec
 
 ```
 src/generique/
-├── app/   GeneriqueApp : point d'entrée, chargement d'OpenCV
-└── ui/    main.fxml : interface
+├── app/        GeneriqueApp : point d'entrée, chargement d'OpenCV
+├── model/      CreditsStyle, VideoInfo, RenderSettings : données du traitement
+├── exception/  VideoProcessingException : erreur avec message pour l'utilisateur
+├── video/      VideoReader : ouverture d'une vidéo et lecture de ses caractéristiques
+└── ui/         main.fxml : interface
 ```
 
 *(Complété au fil du développement — voir `PLAN.md`.)*
