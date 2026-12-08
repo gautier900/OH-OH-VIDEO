@@ -26,6 +26,18 @@ Elle passe les options suivantes à la JVM :
 --module-path /etc/javafx-sdk-21.0.13/lib --add-modules javafx.controls,javafx.fxml -Djava.library.path=/usr/lib/jni
 ```
 
+## Conservation de la bande son
+
+OpenCV ne gère que les images. Quand l'option est cochée :
+
+1. OpenCV écrit une vidéo muette temporaire (`.sans-son-<nom>`, à côté de la sortie) ;
+2. ffmpeg y recopie la piste audio d'origine, sans réencodage
+   (`-map 0:v:0 -map 1:a? -c:v copy -c:a copy -shortest`) ;
+3. le fichier temporaire est supprimé, même en cas d'erreur.
+
+Une vidéo d'origine sans piste audio donne simplement une vidéo muette. Si ffmpeg est absent,
+l'erreur est signalée avant le traitement.
+
 ## Tests unitaires
 
 JUnit 5.11.4 (librairie IntelliJ `junit-jupiter`, jars pris dans le dépôt Maven local `~/.m2`).
@@ -69,7 +81,8 @@ src/generique/
 ├── video/      VideoReader : ouverture d'une vidéo, caractéristiques, lecture image par image
 │               VideoFileWriter : écriture d'une vidéo image par image
 │               OutputFormat : formats de sortie (.mp4 → mp4v, .avi → MJPG)
-│               CreditsVideoProcessor : le moteur (lire → incruster → écrire)
+│               CreditsVideoProcessor : le moteur (lire → incruster → écrire → son)
+│               AudioMuxer : recopie de la bande son d'origine avec ffmpeg
 └── ui/         main.fxml : interface
 ```
 

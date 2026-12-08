@@ -11,4 +11,6 @@ donnees-test/*.mp4
 
 # Vidéos produites par l'application
 sortie/
-*.tmp.mp4
+
+# Vidéo muette intermédiaire (normalement supprimée automatiquement)
+.sans-son-*

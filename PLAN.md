@@ -54,7 +54,7 @@ Principe clé : **le moteur ne connaît pas l'interface** (testable sans fenêtr
 - [x] 9. Incrustation du générique droit → premier générique visible
 
 ### Phase 2 — Son et perspective
-- [ ] 10. Conservation du son (ffmpeg via `ProcessBuilder`, fichier temporaire, vidéo sans audio, ffmpeg absent)
+- [x] 10. Conservation du son (ffmpeg via `ProcessBuilder`, fichier temporaire, vidéo sans audio, ffmpeg absent)
 - [ ] 11. Effet de perspective (`getPerspectiveTransform` + `warpPerspective`, points en constantes documentées)
 - [ ] 12. Assemblage du moteur `CreditsVideoProcessor` + progression
 

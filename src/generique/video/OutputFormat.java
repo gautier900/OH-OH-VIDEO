@@ -1,8 +1,11 @@
 package generique.video;
 
 import java.nio.file.Path;
+import java.util.Arrays;
 import java.util.Locale;
-import java.util.Optional;
+import java.util.stream.Collectors;
+
+import generique.exception.VideoProcessingException;
 
 /**
  * Formats de vidéo que l'application sait écrire, avec le codec OpenCV associé.
@@ -34,14 +37,25 @@ public enum OutputFormat {
         return extension;
     }
 
-    /** Trouve le format correspondant à l'extension du fichier, sans tenir compte des majuscules. */
-    public static Optional<OutputFormat> fromPath(Path file) {
+    /**
+     * Trouve le format correspondant à l'extension du fichier, sans tenir compte des majuscules.
+     *
+     * @throws VideoProcessingException si l'extension ne correspond à aucun format pris en charge
+     */
+    public static OutputFormat of(Path file) throws VideoProcessingException {
         String fileName = file.getFileName().toString().toLowerCase(Locale.ROOT);
         for (OutputFormat format : values()) {
             if (fileName.endsWith("." + format.extension)) {
-                return Optional.of(format);
+                return format;
             }
         }
-        return Optional.empty();
+        throw new VideoProcessingException("Format de sortie non pris en charge : « " + file.getFileName()
+                + " ». Extensions acceptées : " + acceptedExtensions() + ".");
+    }
+
+    private static String acceptedExtensions() {
+        return Arrays.stream(values())
+                .map(format -> "." + format.extension)
+                .collect(Collectors.joining(", "));
     }
 }

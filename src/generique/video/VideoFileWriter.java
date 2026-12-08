@@ -2,8 +2,6 @@ package generique.video;
 
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.Arrays;
-import java.util.stream.Collectors;
 
 import generique.exception.VideoProcessingException;
 import generique.model.VideoInfo;
@@ -35,9 +33,7 @@ public final class VideoFileWriter implements AutoCloseable {
      *                                  n'est pas accessible ou si le codec est indisponible
      */
     public static VideoFileWriter create(Path outputFile, VideoInfo source) throws VideoProcessingException {
-        OutputFormat format = OutputFormat.fromPath(outputFile).orElseThrow(() -> new VideoProcessingException(
-                "Format de sortie non pris en charge : « " + outputFile.getFileName()
-                        + " ». Extensions acceptées : " + acceptedExtensions() + "."));
+        OutputFormat format = OutputFormat.of(outputFile);
         checkCanWrite(outputFile);
 
         Size frameSize = new Size(source.width(), source.height());
@@ -91,11 +87,5 @@ public final class VideoFileWriter implements AutoCloseable {
     private static int fourccCode(OutputFormat format) {
         String code = format.fourcc();
         return VideoWriter.fourcc(code.charAt(0), code.charAt(1), code.charAt(2), code.charAt(3));
-    }
-
-    private static String acceptedExtensions() {
-        return Arrays.stream(OutputFormat.values())
-                .map(format -> "." + format.extension())
-                .collect(Collectors.joining(", "));
     }
 }
