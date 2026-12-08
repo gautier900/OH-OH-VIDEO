@@ -47,6 +47,7 @@ Les vidéos de test ne sont pas versionnées : on les génère avec
 - Texte brut encodé en **UTF-8** (les autres encodages sont refusés avec un message clair).
 - Une ligne du fichier = une ligne du générique ; les lignes vides servent d'espacement.
 - Les lignes vides au début et à la fin du fichier sont ignorées.
+- Une ligne trop large pour la vidéo est coupée automatiquement entre deux mots.
 
 ## Organisation du code
 
@@ -56,6 +57,8 @@ src/generique/
 ├── model/      CreditsStyle, VideoInfo, RenderSettings : données du traitement
 ├── exception/  VideoProcessingException : erreur avec message pour l'utilisateur
 ├── io/         CreditsTextReader : lecture du fichier texte du générique (UTF-8)
+├── render/     CreditsRenderer : dessin du générique complet dans une image transparente (Java2D)
+│               MatConverter : conversion BufferedImage (ABGR) → Mat OpenCV (BGRA)
 ├── video/      VideoReader : ouverture d'une vidéo, caractéristiques, lecture image par image
 │               VideoFileWriter : écriture d'une vidéo image par image
 │               OutputFormat : formats de sortie (.mp4 → mp4v, .avi → MJPG)

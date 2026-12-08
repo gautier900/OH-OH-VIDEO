@@ -49,7 +49,7 @@ Principe clé : **le moteur ne connaît pas l'interface** (testable sans fenêtr
 - [x] 4. Lecture des infos vidéo (`VideoCapture`) + erreurs « fichier absent », « vidéo illisible »
 - [x] 5. Copie vidéo à l'identique + erreurs « codec indisponible », « sortie impossible »
 - [x] 6. Lecture du fichier texte (UTF-8, lignes vides conservées)
-- [ ] 7. Rendu du texte en image (Java2D → `Mat`)
+- [x] 7. Rendu du texte en image (Java2D → `Mat`)
 - [ ] 8. Calcul de la position (tests JUnit)
 - [ ] 9. Incrustation du générique droit → premier générique visible
 
